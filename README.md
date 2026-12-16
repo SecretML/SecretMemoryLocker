@@ -65,6 +65,38 @@ Access is reconstructed dynamically using:
 
 > Your secrets, your rules — no data ever leaves your device.
 
+
+ # SML Browser
+
+**The browser-based evolution of SecretMemoryLocker.**
+
+## Development Started
+
+We are starting the development of **SML Browser** — a browser-based extension of SecretMemoryLocker, bringing its functionality directly to the web browser.
+
+The goal is to perform cryptographic operations locally on the user's device, without requiring a backend for processing sensitive data.
+
+### Live Prototype
+
+The first working prototype is available:
+
+**[Open SML Browser — Memory Key Generator](https://secretmemorylocker.com/browser-version/en/memory-derived-key-generator)**
+
+It demonstrates **MDK_V4 Memory Key generation** using JavaScript, WebAssembly and Argon2id, with all key derivation operations performed locally in the browser.
+
+### Development Goals
+
+- Bring SecretMemoryLocker functionality to the browser.
+- Perform cryptographic operations client-side.
+- Avoid transmitting sensitive user data to a processing server.
+- Gradually expand browser functionality.
+
+**SML Browser is under active development. This is the beginning of the project.**
+
+---
+
+[SecretMemoryLocker Website](https://secretmemorylocker.com) · [Windows App](https://apps.microsoft.com/detail/9pc6pks92b0x) · [White Paper](https://secretmemorylocker.com/white-paper/en/vision-and-concept)
+
 ### SML in Action (v5.+)
 > **What doesn't exist cannot be stolen.**
 
