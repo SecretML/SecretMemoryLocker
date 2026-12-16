@@ -73,7 +73,7 @@ Access is reconstructed dynamically using:
 
 ---
 
- # SML Browser
+### SML Browser
 
 **The browser-based evolution of SecretMemoryLocker.**
 
