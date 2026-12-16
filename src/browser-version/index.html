@@ -1,1 +1,79 @@
 
+<!DOCTYPE html>
+<html lang="en" data-app="sml-browser" data-feature="memory-derived-key-generator">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="no-referrer">
+
+    <title>SML Browser — Memory Key Generator</title>
+
+    <meta name="description" content="SML Browser — browser-based cryptographic tools with local processing.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container" data-module="mdk-generator">
+
+        <header>
+            <h1>SML Browser</h1>
+        </header>
+
+        <section class="hero" aria-labelledby="feature-title">
+            <h2 id="feature-title">Memory-Derived Key Generator</h2>
+            <p class="hero-note">
+                Runs locally in your browser using Web Worker and WebAssembly.
+                Memory words and generated keys are not sent to a server by the application.
+            </p>
+        </section>
+
+        <section class="generator" aria-label="Key derivation controls">
+
+            <div class="input-header">
+                <label for="memory-input">SECRET MEMORY INPUT</label>
+                <span id="word-count" aria-live="polite">0</span>
+            </div>
+
+            <textarea
+                id="memory-input"
+                name="memory-input"
+                placeholder="Enter words or numbers separated by spaces."
+                spellcheck="false"
+                autocomplete="off"
+                autocorrect="off"
+                autocapitalize="off"
+                data-gramm="false"
+                data-enable-grammarly="false"
+            ></textarea>
+
+            <p class="normalization-note">
+                ✓ Automatic normalization active (case &amp; extra spaces)
+            </p>
+
+            <button type="button" id="invoke-button" disabled>
+                INVOKE
+            </button>
+
+            <div
+                id="result"
+                class="result"
+                role="status"
+                aria-live="polite"
+            ></div>
+
+        </section>
+
+        <footer>
+            SML Browser
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
+
