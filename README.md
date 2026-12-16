@@ -48,6 +48,12 @@
   <a href="https://apps.microsoft.com/detail/9pc6pks92b0x">
     <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft Store" height="50" />
   </a>
+  </p>
+  <p align="center">
+
+  <a href="https://secretmemorylocker.com/browser-version/en/memory-derived-key-generator">
+    <img src="https://img.shields.io/badge/Try%20in%20Browser-SML%20Browser-0A84FF?logo=googlechrome&logoColor=white" alt="SML Browser" height="28" />
+  </a>
 </p>
 
 ### 🧩 The Philosophy
@@ -65,6 +71,7 @@ Access is reconstructed dynamically using:
 
 > Your secrets, your rules — no data ever leaves your device.
 
+---
 
  # SML Browser
 
@@ -96,6 +103,8 @@ It demonstrates **MDK_V4 Memory Key generation** using JavaScript, WebAssembly a
 ---
 
 [SecretMemoryLocker Website](https://secretmemorylocker.com) · [Windows App](https://apps.microsoft.com/detail/9pc6pks92b0x) · [White Paper](https://secretmemorylocker.com/white-paper/en/vision-and-concept)
+
+---
 
 ### SML in Action (v5.+)
 > **What doesn't exist cannot be stolen.**
